@@ -15,6 +15,7 @@ For an enhanced version of this dataset with more details:
 |SaaS    |Free   |73              |https://www.sourceforge.net/             |https://sourceforge.net/software/vendors/new                                                       |
 |SaaS    |Sign In|68              |https://www.gartner.com/                 |https://www.gartner.com/en/digital-markets/capterra-provider-signup                                |
 |SaaS    |Sign In|62              |https://www.clutch.co/                   |https://clutch.co/get-listed                                                                       |
+|SaaS    |Free   |55              |https://rankinpublic.xyz/                |https://rankinpublic.xyz/agents                                          |
 |SaaS    |Sign In|53              |https://www.alternative.me/              |https://alternative.me/how-to/submit-software/                                                     |
 |SaaS    |Sign In|50              |https://www.devpost.com/                 |https://info.devpost.com/product/public-hackathons#start-your-hackathon                            |
 |SaaS    |Sign In|50              |https://www.softwaresuggest.com/         |https://www.softwaresuggest.com/vendors                                                            |
